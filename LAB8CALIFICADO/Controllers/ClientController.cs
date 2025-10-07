@@ -15,7 +15,7 @@ public class ClientController : ControllerBase
     }
 
     /// <summary>
-    /// Ejercicio 1: Obtener clientes por nombre
+    /// Ejercicio 1: Obtener clientes por nombreS
     /// </summary>
     [HttpGet("by-name/{name}")]
     public async Task<IActionResult> GetClientsByName(string name)
